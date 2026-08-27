@@ -1,0 +1,8 @@
+# Deployed to a Linux host (IONOS/Apache). Keep LF endings so files uploaded
+# straight from a Windows working copy don't carry CRLF — harmless for PHP,
+# but .htaccess parsing is less forgiving.
+*.php text eol=lf
+*.htaccess text eol=lf
+.htaccess text eol=lf
+*.css text eol=lf
+*.md text eol=lf

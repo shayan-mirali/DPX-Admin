@@ -1,0 +1,7 @@
+# Holds the admin password hash and the Resend API key.
+config.php
+
+# Customer data and saved edits — these live on the server, not in git.
+storage/*.jsonl
+storage/*.json
+storage/backups/
